@@ -1,0 +1,169 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.8;
+    margin: 0;
+    background-color: #f9fafb;
+    color: #222;
+}
+
+a {
+    color: #0072ff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+header {
+    background: linear-gradient(135deg, #E36414, #800200);
+    color: white;
+    text-align: center;
+    padding: 0.5rem;
+    margin-top: 0;
+}
+
+header h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+.titulo-rojo {
+    color: #6d0403;
+}
+
+header p {
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto 4rem; 
+    color: #f5f5f59d;
+}
+
+.nav-menu-fixed {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background: linear-gradient(135deg, #E36414, #800200); 
+    padding: 0.5rem 1rem;
+}
+
+.nav-menu {
+    list-style: none; 
+    margin: 0 auto; 
+    padding: 0;
+    display: flex; 
+    justify-content: center; 
+    gap: 2.5rem; 
+    max-width: 900px;
+}
+
+.nav-menu li {
+    margin: 0;
+}
+
+.nav-menu a {
+    color: white; 
+    text-decoration: none;
+    font-weight: 500; 
+    padding: 0.5rem 1rem; 
+    border-radius: 4px; 
+    transition: background-color 0.3s ease;
+}
+
+.nav-menu a:hover {
+    background-color: rgba(255, 255, 255, 0.1); 
+    text-decoration: underline;
+}
+
+
+section {
+    max-width: 900px;
+    margin: 2rem auto;
+    background: white; 
+    border-radius: 12px; 
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1); 
+    padding: 2rem; 
+    position: relative; 
+}
+
+section:hover{
+    background: rgba(226, 224, 224, 0.162); 
+}
+
+
+section h2 {
+    color: #800200;
+    border-bottom: 3px solid #E36414;
+    padding-bottom: 0.3rem;
+    margin-bottom: 1rem;
+}
+
+section h3 {
+    margin-top: 1.5rem;
+    color: #004b8d;
+}
+
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1.5rem 0;
+    font-size: 0.95rem;
+}
+
+th, td {
+    border: 1px solid #800200;
+    padding: 0.8rem;
+    text-align: left;
+}
+
+th {
+    background-color: #e36314e0;
+    color: white;
+}
+
+img{
+    width: 100%; 
+    margin-top: 1rem; 
+    border-radius: 10px; 
+}
+
+
+.not-for-sale-label {
+    position: absolute; 
+    top: 10px;          
+    right: 10px;        
+    background-color: #800200; 
+    color: white;   
+    padding: 0.5rem 1rem;
+    border-radius: 4px; 
+    font-weight: bold; 
+    font-size: 0.9rem;  
+}
+
+
+.formulario-contacto {
+    margin: 3rem auto; 
+    padding: 1.5rem; 
+    background-color:#e3631439; 
+}
+
+.formulario-contacto:hover{
+    background-color:#e3631449; 
+}
+
+button{
+    background-color: #800200;
+    color:white;
+    border-radius: 4px;
+}    
+
+
+footer {
+    text-align: center;
+    padding: 2rem;
+    background: #800200;
+    color: white;
+    margin-top: 3rem;
+}
